@@ -1,0 +1,233 @@
+{
+  "v31_protected_modules": {
+    "src/App.tsx": {
+      "unchanged": true,
+      "sha256": "4c8173cf549d8ddd378ed2cb04192424f367a374489d64c2ea9a10edb70746c8"
+    },
+    "src/ClassroomPage.tsx": {
+      "unchanged": true,
+      "sha256": "1d2c90ef8d403b536229de93598d55b4aedb101cb4eaba53a8a23f9ac69790e6"
+    },
+    "src/ConceptDiagnosis.tsx": {
+      "unchanged": true,
+      "sha256": "1c7c175f0037ccb17dac392e80a59fe5f12de381424da864434539c5b9a8fcff"
+    },
+    "src/HomeBook.tsx": {
+      "unchanged": true,
+      "sha256": "92e1892091464b2907e5db1fba1a52a1f632d47c92eb77e927b190609734a2a8"
+    },
+    "src/InquiryActivity.tsx": {
+      "unchanged": true,
+      "sha256": "562cf4bb9f366672f4b1bd356f74e67f5733fff4a1f3f13400098f654adde06f"
+    },
+    "src/KnowledgeDrawer.tsx": {
+      "unchanged": true,
+      "sha256": "2c140f179f3c292fce1dba1f69b01967487bd5c6460670b6148b045bbb0851a6"
+    },
+    "src/KnowledgeLayers.tsx": {
+      "unchanged": true,
+      "sha256": "7e152f9c4c7eadcbcbaa0bc7eee036e92dc34b26bbe48a73446592452404134f"
+    },
+    "src/KnowledgePassport.tsx": {
+      "unchanged": true,
+      "sha256": "5db7ad2cd785dd449fb3d596f5abff8fbc92bd43dcfd19c112f29c550c6c3545"
+    },
+    "src/RemedialLearning.tsx": {
+      "unchanged": true,
+      "sha256": "db4830365234192958deeea840061c318293e34474751867493409bcf37fc60d"
+    },
+    "src/ScienceAnimations.tsx": {
+      "unchanged": true,
+      "sha256": "40128735a0051eab4215fd5fd97bc2c9733159cc82d4d295e9b8920fd1642537"
+    },
+    "src/StructureArt.tsx": {
+      "unchanged": true,
+      "sha256": "b2c236bf6b7cebbd952d44d70f15dee500800e989663064a5d3de429cac045a7"
+    },
+    "src/StructureArticle.tsx": {
+      "unchanged": true,
+      "sha256": "2b1adc9bfe7a8175506395b7157a808d83cde4793adba85d66556f9464f69ba0"
+    },
+    "src/StructureCards.tsx": {
+      "unchanged": true,
+      "sha256": "8907476f5f0df6c7f2ced45531b9b50a54ea01c4b08accbe56d6978f04b384a5"
+    },
+    "src/StructureProgress.tsx": {
+      "unchanged": true,
+      "sha256": "2832d3af98d48cadb2c6a75b6c8a7060b26ffb86a2e117af24745f1b33bd984f"
+    },
+    "src/SystemLinks.tsx": {
+      "unchanged": true,
+      "sha256": "37ae68845577c1a8060b0a29d99fd1ffacf26f1ef8b72d8e1386c9cc1515d657"
+    },
+    "src/arrows.ts": {
+      "unchanged": true,
+      "sha256": "a956a40f284974cdef1e78b3aa33bb8fd06ee92bf26fe1136ceac1b04ab9379a"
+    },
+    "src/art.tsx": {
+      "unchanged": true,
+      "sha256": "17c915828b89fd12b37d55d1639daab1d760d7efb00505c52c26303fefdbb4ce"
+    },
+    "src/atlas.tsx": {
+      "unchanged": true,
+      "sha256": "98f56be3bf961278039b580e7c1e71f08676bf8699fdcd4b62f95474f123273d"
+    },
+    "src/bodySystems.tsx": {
+      "unchanged": true,
+      "sha256": "f160d2829927712b133d80e76b38f3873340ea78d6c27b44a364076174ecab44"
+    },
+    "src/bookData.ts": {
+      "unchanged": true,
+      "sha256": "5eef5244935fde0bc81b5dbe92669b6712a76f636ae43bd77536876d662f0699"
+    },
+    "src/classroomBridgeUI.tsx": {
+      "unchanged": true,
+      "sha256": "d012bd0052bc8dbd88493942be5c17cc90c2e64bb2f85bfcd3f630d333b3ed33"
+    },
+    "src/data.ts": {
+      "unchanged": true,
+      "sha256": "f168f4d361f451d4d08c69500827244a31b6ff84d7c712e14f94f2c23c538c62"
+    },
+    "src/experienceBridge.ts": {
+      "unchanged": true,
+      "sha256": "57e7c7a8fa201a92519e29b6363bf7664c97e256289e35b3d03f0e3bd8c87ebe"
+    },
+    "src/experienceContext.tsx": {
+      "unchanged": true,
+      "sha256": "c94bcf7cf9aebb608e2bf5a7fb207ef8f336710f30e744b1d4dfa079282231e8"
+    },
+    "src/experienceData.ts": {
+      "unchanged": true,
+      "sha256": "17adeca27029f3755c20dd4427457a55ab0654f0bbd0210ea8d6a8dffc08d2d0"
+    },
+    "src/experienceLogic.ts": {
+      "unchanged": true,
+      "sha256": "14c78890a6c44618329187449426726c4d83b3db49dbfc4d6cb9af7ba672ba9c"
+    },
+    "src/experienceUI.tsx": {
+      "unchanged": true,
+      "sha256": "02cece1697429f299ecb3fce71b56bfbd4b02a06735e30e964eb42735e280d45"
+    },
+    "src/games.tsx": {
+      "unchanged": true,
+      "sha256": "f4c89dad48e378742cde2c720b2400820aa202dc4385a6f455c6e6c4246148dc"
+    },
+    "src/interaction.ts": {
+      "unchanged": true,
+      "sha256": "a718c110e8117f117163842ce5dd10ae1cd904d560e5d031dee3cba82fd9d0d1"
+    },
+    "src/knowledge.css": {
+      "unchanged": true,
+      "sha256": "568e1e75e29f9cc58b9d1e9c8a625454ba044be9e146de06602bac32b1052340"
+    },
+    "src/knowledgeBridge.ts": {
+      "unchanged": true,
+      "sha256": "9e54d46fc1097630927bd19c8e2ef3415d5c28280dc075ada1de6c26dc1d0659"
+    },
+    "src/knowledgeContext.tsx": {
+      "unchanged": true,
+      "sha256": "da4e6ed5f913f1e478443acd80467243ad0e010eddacf0a12626145762b58248"
+    },
+    "src/knowledgeData.ts": {
+      "unchanged": true,
+      "sha256": "cda6c22435fbacb3dfa58224bdd645fefc2acd3c7ce13154aa58cfbefce1c114"
+    },
+    "src/knowledgeLogic.ts": {
+      "unchanged": true,
+      "sha256": "0a14829fef893d958e7e20c0ebc8d3c0f224aeb4ae6c0364fa8b53fb4b5181bd"
+    },
+    "src/knowledgeProgress.tsx": {
+      "unchanged": true,
+      "sha256": "9b18c5ae313434a6347b8439d9f66375a246474ca99e7005820ebd90b171fba9"
+    },
+    "src/knowledgeUI.tsx": {
+      "unchanged": true,
+      "sha256": "9488a1b4c4894d6c4c7e0cf99726520eeb6264e9d4b5ebe3e77f88e6528983ca"
+    },
+    "src/league.tsx": {
+      "unchanged": true,
+      "sha256": "6e354f2b409da585b4ce6512e73c985b98722b4bef251af93fba79a3ada6ae54"
+    },
+    "src/learning.tsx": {
+      "unchanged": true,
+      "sha256": "aff50c183fbcef6ccf90031c20b39d487d44c2d65409e95de45c64426eedbcb2"
+    },
+    "src/logic.ts": {
+      "unchanged": true,
+      "sha256": "2d124fb72e5110c57514215ca6b32473e5e59ae917c6cee4995b592f51ad3df7"
+    },
+    "src/mechanismLogic.ts": {
+      "unchanged": true,
+      "sha256": "0f3ac63a2d8eaea649c372b04c9aa22c71528d0243003f274ec3886dd46404f4"
+    },
+    "src/navigation.tsx": {
+      "unchanged": true,
+      "sha256": "a02d1d5502259c547b126d1aca1c2d26bf29aadfd9783edf2842fb7335d636a7"
+    },
+    "src/paperRuntime/jsx-dev-runtime.ts": {
+      "unchanged": true,
+      "sha256": "96b2c5cd171ea0ee27c369d64c712632c063d5f66c9a6b54f5486baaf0b78963"
+    },
+    "src/paperRuntime/jsx-runtime.ts": {
+      "unchanged": true,
+      "sha256": "efb6913d5d9c147aa39941cde7376c2471e78089978fa2d2c6c4fe9f0eb989bb"
+    },
+    "src/passportLogic.ts": {
+      "unchanged": true,
+      "sha256": "905ed5690b50ce8320c4319d94c49b11cc89f71f99b5ac398ccad848b1a848e3"
+    },
+    "src/store.tsx": {
+      "unchanged": true,
+      "sha256": "7f048f7d29bd639a46c47ee45ecb5ecac9fd6747e4c606c35d56c2bf068d4589"
+    },
+    "src/storybook.css": {
+      "unchanged": true,
+      "sha256": "aa94c9a9c83dd2d0aefe7608a0d28499f994594ca1c5d8481cecd440ab131916"
+    },
+    "src/storybook.tsx": {
+      "unchanged": true,
+      "sha256": "c7a249fa5c9edd071043a444bae8bfc0a59a645bc3a3fcdcb89aece327770bd0"
+    },
+    "src/structureDetails.ts": {
+      "unchanged": true,
+      "sha256": "8048179839ce4ea8351320202f4d15f2ff9e746cce9a598a24187cf39bbc2de9"
+    },
+    "src/structureLogic.ts": {
+      "unchanged": true,
+      "sha256": "8b981e8306688a68cdf1b1abe23228e8e342d3e01b05275cc5a32e384ba26ce6"
+    },
+    "src/structureNodes.ts": {
+      "unchanged": true,
+      "sha256": "09dab7b37e459b5d94d4e1e50cadf1bd66eda611f7301dd90c935a4d0ba06f47"
+    },
+    "src/studentCopy.ts": {
+      "unchanged": true,
+      "sha256": "5da1200b7e33546b236892d395d8b579cdcd50fdc4e3f05f52186b5dfc89b00f"
+    },
+    "src/styles.css": {
+      "unchanged": true,
+      "sha256": "f19e351fa9706225fde68d4575d28223908d54f175c7159f95f50215c605d7aa"
+    },
+    "src/ui.tsx": {
+      "unchanged": true,
+      "sha256": "711ad13d8d687fda15628ecb961729faeecc92561cdc76d6e9c45ca5198b8da8"
+    },
+    "src/useImmersive.tsx": {
+      "unchanged": true,
+      "sha256": "735d082f2b5aa6b7edc16297da09029fe5b1d68a8dfcf61ae5a657a5e27499bb"
+    },
+    "src/vite-env.d.ts": {
+      "unchanged": true,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    }
+  },
+  "unchanged_count": 55,
+  "v30_SystemSketch_identical": true,
+  "v30_SystemSketch_sha256": "ba58695ab466ec30e19f052063364dda9b585a4d228220621744ddcffad394bc",
+  "changed_application_files": [
+    "src/systemCards.tsx",
+    "src/systemCards.css",
+    "src/activities.css",
+    "src/main.tsx"
+  ]
+}
