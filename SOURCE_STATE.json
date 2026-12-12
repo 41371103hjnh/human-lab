@@ -1,0 +1,10 @@
+{
+  "product": "HUMAN LAB v3.1 器官系統卡片修復",
+  "saved_version": 8,
+  "version_id": "appgprj_6afab92119d48191a6e280c537308b58~appgver_fd1f249244a88191bcac98702331bc4c",
+  "source_commit": "578451e14399cc2438211a3c50d5077baeaf3d84",
+  "status": "saved_without_deployment",
+  "deployment_id": null,
+  "public_site_changed": false,
+  "built_preview": "node serve.mjs -> http://127.0.0.1:8080/#systems"
+}
