@@ -32,7 +32,7 @@ jobs:
         run: npm ci
 
       - name: Build website
-        run: npm run build -- --base=./
+        run: npm run build -- --base=/human-lab/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
