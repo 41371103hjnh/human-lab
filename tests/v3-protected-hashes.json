@@ -1,0 +1,11 @@
+{
+  "src/data.ts": "f168f4d361f451d4d08c69500827244a31b6ff84d7c712e14f94f2c23c538c62",
+  "src/games.tsx": "f4c89dad48e378742cde2c720b2400820aa202dc4385a6f455c6e6c4246148dc",
+  "src/art.tsx": "17c915828b89fd12b37d55d1639daab1d760d7efb00505c52c26303fefdbb4ce",
+  "src/interaction.ts": "a718c110e8117f117163842ce5dd10ae1cd904d560e5d031dee3cba82fd9d0d1",
+  "src/logic.ts": "2d124fb72e5110c57514215ca6b32473e5e59ae917c6cee4995b592f51ad3df7",
+  "src/store.tsx": "7f048f7d29bd639a46c47ee45ecb5ecac9fd6747e4c606c35d56c2bf068d4589",
+  "src/SystemLinks.tsx": "37ae68845577c1a8060b0a29d99fd1ffacf26f1ef8b72d8e1386c9cc1515d657",
+  "src/knowledgeData.ts": "cda6c22435fbacb3dfa58224bdd645fefc2acd3c7ce13154aa58cfbefce1c114",
+  "src/knowledgeLogic.ts": "0a14829fef893d958e7e20c0ebc8d3c0f224aeb4ae6c0364fa8b53fb4b5181bd"
+}

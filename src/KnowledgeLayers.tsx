@@ -1,0 +1,3 @@
+export function KnowledgeLayers({id,layer,onChange}:{id:string;layer:number;onChange:(i:number)=>void}){
+ return <div className="knowledge-layer-tabs" role="tablist" aria-label="知識卡學習層次">{['10 秒認識','深入探索','挑戰與驗證'].map((name,i)=><button key={name} role="tab" tabIndex={layer===i?0:-1} id={'layer-tab-'+id+i} aria-selected={layer===i} aria-controls={'layer-panel-'+id+i} onClick={()=>onChange(i)} onKeyDown={e=>{let next=i;if(e.key==='ArrowLeft')next=(i+2)%3;else if(e.key==='ArrowRight')next=(i+1)%3;else if(e.key==='Home')next=0;else if(e.key==='End')next=2;else return;e.preventDefault();onChange(next);document.getElementById('layer-tab-'+id+next)?.focus();}}><span>0{i+1}</span>{name}</button>)}</div>;
+}

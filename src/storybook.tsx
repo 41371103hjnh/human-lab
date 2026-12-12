@@ -1,0 +1,51 @@
+import {BookArrow} from './arrows';
+import { useState, type ReactNode } from 'react';
+import { Anatomy, OrganShape, BoneShape } from './art';
+import type { BodySystem } from './knowledgeData';
+import { systemEditions } from './bookData';
+
+export function BookHeading({chapter,title,description,children}:{chapter:string;title:string;description:string;children?:ReactNode}) {
+  return <header className="book-heading"><div><span className="book-kicker">HUMAN LAB FIELD BOOK <b>{chapter}</b></span><h1>{title}</h1><p>{description}</p></div>{children}</header>;
+}
+export function FieldSteps(){return <div className="field-steps" aria-label="學習循環">{['觀察','預測','操作','回饋','解釋','再挑戰'].map((s,i)=><span key={s}><b>{String(i+1).padStart(2,'0')}</b>{s}{i<5&&<BookArrow direction="right" size={21}/>}</span>)}</div>;}
+export function Researcher({pose='observe'}:{pose?:'observe'|'run'|'think'|'celebrate'}) {
+  const running=pose==='run',celebrate=pose==='celebrate';
+  return <svg className="researcher-art" viewBox="0 0 240 250" aria-hidden="true"><g stroke="#352725" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round">
+    <path d={running?'M117 163l-28 47-37 14 7 10 47-12 34-40M145 165l35 25 8 43 13-1-4-55-36-28':'M102 163l-10 68h23l16-54 8 54h25l-9-68'} fill="#166E79"/>
+    <path d={running?'M91 106l-35 16-18-24M155 108l40 8 14-30':celebrate?'M92 106L57 65l-7-31M154 106l34-38 7-36':'M92 106l-31 41-23-11M155 106l34 37 20-31'} fill="none" stroke="#CD765D" strokeWidth="16"/>
+    <path d="M97 98l-17 64q45 19 86 1l-13-65-22-8Z" fill="#EF796B"/>
+    <path d="M86 137l72 1M83 150l78 1" fill="none" stroke="#FFF8EF" strokeWidth="8"/>
+    <path d="M99 224l-17 8-2 9h39v-17M140 224v17h40l-4-10-15-7" fill="#352725"/>
+    <path d="M117 78v20q13 10 23-1V78" fill="#D88A6A"/>
+    <ellipse cx="127" cy="57" rx="35" ry="38" fill="#E8A581"/>
+    <path d="M92 58Q72 11 119 11q49-7 45 43l-18-7-7-21q-15 24-47 18" fill="#51362B"/>
+    <circle cx="112" cy="58" r="11" fill="#FFF8EF"/><circle cx="144" cy="58" r="11" fill="#FFF8EF"/><path d="M123 58h10M99 55l-10-4" fill="none"/>
+    <circle cx="113" cy="59" r="2.5" fill="#352725"/><circle cx="144" cy="59" r="2.5" fill="#352725"/>
+    <path d="M126 61l-3 12h8M115 80q13 11 24-1" fill="none"/>
+    {pose==='think'&&<><path d="M185 40q20-20 34 0q6 15-13 25v9" fill="none" stroke="#168B97" strokeWidth="5"/><circle cx="204" cy="85" r="3" fill="#168B97" stroke="none"/></>}
+    {celebrate&&<g fill="#FFCB66"><path d="M40 36l5 13 14 1-11 9 3 14-12-8-12 7 4-14-10-9 14-1Z"/><path d="M205 30l3 8 9 2-7 6 1 9-8-5-8 4 2-9-6-6 9-1Z"/></g>}
+  </g></svg>;
+}
+export function OrganPortrait({id,face=false}:{id:string;face?:boolean}){
+  return <svg className="organ-portrait" viewBox="-8 -8 116 116" aria-hidden="true"><OrganShape id={id} color={id==='brain'?'#F5A8B8':id==='lungs'?'#88C9D6':id==='heart'?'#EF796B':id==='liver'?'#C17D5C':id==='small'?'#FFCB66':'#F5A8B8'}/>{face&&<g stroke="#352725" strokeLinecap="round" fill="#352725"><circle cx="39" cy="54" r="2.5"/><circle cx="61" cy="54" r="2.5"/><path d="M43 65q7 7 14 0" fill="none" strokeWidth="2.5"/></g>}</svg>;
+}
+export function BookCoverArt(){return <div className="book-cover-art"><div className="cover-figure-meta"><span>PLATE 01 / 人體合作地圖</span><span>教學示意</span></div><div className="cover-figure"><Anatomy all/></div><div className="cover-note brain-note"><span>01 / 大腦</span><b>感覺與思考</b><i/></div><div className="cover-note heart-note"><span>02 / 心臟</span><b>循環的動力</b><i/></div><div className="cover-note gut-note"><span>03 / 消化道</span><b>食物的旅程</b><i/></div><div className="cover-character"><Researcher pose="observe"/></div><div className="book-seal"><span>HUMAN</span><b>LAB</b><small>EXPLORE & REPAIR</small></div><div className="cover-figure-foot"><span>人體右側 R</span><span>正面觀｜畫面左方為人體右側</span></div></div>;}
+
+/** Original conceptual icons, never a replacement for the anatomical placement model. */
+export function SystemSketch({id}:{id:string}){
+  return <svg className={'system-sketch sketch-'+id} viewBox="0 0 360 210" aria-hidden="true"><g fill="none" stroke="#352725" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+    {id==='digestive'?<><path d="M140 10v48q-9 15-26 12" stroke="#EF796B" strokeWidth="13"/><g transform="translate(128 42) scale(1.05)"><OrganShape id="stomach" color="#EF796B"/></g><g transform="translate(102 114) scale(1.9 .86)"><OrganShape id="large" color="#EF796B"/></g><g transform="translate(140 131) scale(1.08 .55)"><OrganShape id="small" color="#FFCB66"/></g><path d="M78 34l-19 22M251 155l33-15M254 38l17-19"/><circle cx="74" cy="28" r="13" fill="#FFF8EF"/><path d="M68 28h12M74 22v12"/></>:id==='respiratory'?<><g transform="translate(75 20) scale(2.05 1.8)"><OrganShape id="lungs" color="#74BDCC"/></g><path d="M60 182q120 31 239 0" stroke="#EF796B" strokeWidth="9"/><path d="M39 53l-20 15 20 15M303 53l20 15-20 15M49 69H20M300 69h23"/><circle cx="304" cy="130" r="26" fill="#FFF8EF"/>{[[291,123],[310,116],[302,140],[318,135]].map(([x,y])=><circle key={x} cx={x} cy={y} r="7" fill="#F5A8B8"/>)}</>:id==='circulatory'?<><path d="M135 54C40-10-2 106 82 161q53 34 101-12M225 61C315-13 362 106 277 165q-50 29-97-14" stroke="#168B97" strokeWidth="7"/><path d="M225 61C315-13 362 106 277 165" stroke="#EF796B" strokeWidth="7"/><g transform="translate(116 32) scale(1.35 1.42)"><OrganShape id="heart" color="#EF796B"/></g><path d="M58 98l-8 11-8-11M305 99l8-11 8 11" strokeWidth="4"/><circle cx="60" cy="45" r="9" fill="#B8E2ED"/><circle cx="298" cy="162" r="9" fill="#EF796B"/></>:id==='musculoskeletal'?<><g transform="translate(80 -4) scale(.55)"><BoneShape id="skull"/><BoneShape id="ribs"/><BoneShape id="sternum"/><BoneShape id="spine"/></g><path d="M62 150q13-58 56-22l24 34-26 23-26-27-25 9Z" fill="#EF796B"/><path d="M78 145q10-17 26-1M288 50l19 9M289 70l18-6"/><circle cx="280" cy="143" r="33" fill="#FFCB66"/><path d="M259 143h42M280 122v42"/></>:id==='urinary'?<><g transform="translate(88 8) scale(1.8 1.24)"><OrganShape id="kidneys" color="#F5A8B8"/></g><path d="M163 127v18q17 31 35 0v-18M180 163v30" stroke="#EF796B" strokeWidth="6"/><path d="M146 139q34-19 68 0q9 34-34 39q-42-4-34-39Z" fill="#F5A8B8"/></>:id==='nervous'?<><g transform="translate(107 5) scale(1.35)"><OrganShape id="brain" color="#F5A8B8"/></g><path d="M180 119v80M179 148l-63 39M181 148l63 39M179 175l-29 26M181 175l29 26" stroke="#168B97" strokeWidth="5"/><path d="M62 91l15 12-13 10 17 10M278 63l-11 12 12 11-13 12" stroke="#D09A24" strokeWidth="5"/></>:id==='endocrine'?<><path d="M92 160q84-51 172-3" stroke="#168B97" strokeWidth="15"/>{[[113,147],[152,134],[195,136],[235,146]].map(([x,y],i)=><g key={x}><circle cx={x} cy={y} r="8" fill={i%2?'#FFCB66':'#EF796B'}/><path d={`M${x} ${y-25}v-20`} strokeDasharray="3 5"/></g>)}<path d="M140 61q41-44 83 0l-26 32h-34Z" fill="#F5A8B8"/><path d="M144 55l-16-17M224 55l16-17"/></>:id==='defense'?<><path d="M181 18l79 32-9 72q-20 57-70 75q-55-20-72-75l-9-72Z" fill="#B6D8C8"/><circle cx="180" cy="104" r="38" fill="#FFF8EF"/><path d="M162 104l14 15 24-32" stroke="#168B97" strokeWidth="7"/>{[[61,60],[285,143],[65,158]].map(([x,y])=><g key={x}><circle cx={x} cy={y} r="12" fill="#EF796B"/><path d={`M${x-18} ${y}h36M${x} ${y-18}v36`}/></g>)}</>:<><circle cx="209" cy="105" r="53" fill="#F5A8B8"/><circle cx="209" cy="105" r="37" fill="#FFF8EF"/><circle cx="209" cy="105" r="11" fill="#FFCB66"/><path d="M51 118q21 13 32-1q13-15 24-2q14 16 28 0q12-15 23-10" stroke="#168B97" strokeWidth="4"/><ellipse cx="159" cy="104" rx="12" ry="8" fill="#168B97"/><path d="M274 46l10-13M283 56l17-1"/></>}
+  </g></svg>;
+}
+export function FlowMap({system,step,onStep}:{system:BodySystem;step:number;onStep:(step:number)=>void}) {
+  const n=system.flow.length,cols=Math.min(4,n),rows=Math.ceil(n/cols),width=640,height=rows*100+20;
+  const points=system.flow.map((_,i)=>{const r=Math.floor(i/cols),c=i%cols;return [70+(r%2?cols-1-c:c)*(500/Math.max(1,cols-1)),54+r*100];});
+  return <svg className="flow-map" viewBox={`0 0 ${width} ${height}`} role="group" aria-label={system.name+'流程地圖：可點擊或用鍵盤選站'}>
+    {points.slice(0,-1).map(([x,y],i)=>{const [nx,ny]=points[i+1],dx=nx-x,dy=ny-y,len=Math.hypot(dx,dy),ux=dx/len,uy=dy/len,ex=nx-ux*27,ey=ny-uy*27;return <g key={i} fill="none" stroke="#957A62" strokeWidth="2"><path d={`M${x+ux*27} ${y+uy*27}L${ex} ${ey}`} strokeDasharray="5 5"/><path d={`M${ex-ux*8-uy*5} ${ey-uy*8+ux*5}L${ex} ${ey}L${ex-ux*8+uy*5} ${ey-uy*8-ux*5}`}/></g>;})}
+    {system.flow.map((s,i)=><g key={s.label} className={'map-stop '+(i===step?'active':'')} role="button" tabIndex={0} aria-label={'地圖第'+(i+1)+'站：'+s.label} aria-pressed={step===i} onClick={()=>onStep(i)} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onStep(i);}}}><circle cx={points[i][0]} cy={points[i][1]} r="24" fill={step===i?'#FFCB66':i<step?'#B6D8C8':'#FFF8EF'} stroke="#352725" strokeWidth={step===i?3:1.5}/><text x={points[i][0]} y={points[i][1]+6} textAnchor="middle" fontSize="18" fontWeight="800" fill="#352725">{String(i+1).padStart(2,'0')}</text><text x={points[i][0]} y={points[i][1]+43} textAnchor="middle" fontSize="12" fill="#352725">{s.label.length>13?s.label.slice(0,12)+'…':s.label}</text></g>)}
+  </svg>;
+}
+export function LifeComic({system}:{system:BodySystem}) {
+  const scene=systemEditions[system.id],[revealed,setRevealed]=useState(false);
+  return <section className="life-comic"><div className="comic-heading"><span className="book-kicker">LIFE & SCIENCE / 生活觀察室</span><h3>如果是你，會怎麼解釋</h3><p>先預測，再打開科學線索｜觀察活動不計分，答題表現另記於下方測驗</p></div><div className="comic-panels">{scene.scene.map((line,i)=><div className={'comic-panel panel-'+i} key={line}><span className="comic-sequence">0{i+1}</span><p className="speech-note">{line}</p>{i===1?<SystemSketch id={system.id}/>:<Researcher pose={i===0?(system.id==='circulatory'||system.id==='respiratory'?'run':'observe'):'think'}/>}</div>)}</div><div className="comic-prediction"><strong>{scene.question}</strong><button className="btn secondary" onClick={()=>setRevealed(v=>!v)} aria-expanded={revealed}>{revealed?'收起科學線索':'我先想好了，看看解釋'} <BookArrow direction="up-right"/></button></div>{revealed&&<div className="comic-explanation" role="status"><span>科學線索</span><p>{scene.answer}</p><p className="small">生活連結｜{system.application}</p></div>}</section>;
+}
