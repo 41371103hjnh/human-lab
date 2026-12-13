@@ -59,8 +59,8 @@ const bgmRef = useRef<HTMLAudioElement | null>(null);
 useEffect(() => {
   if (!bgmRef.current) {
     bgmRef.current = new Audio(
-      `${import.meta.env.BASE_URL}bgm.m4a`
-    );
+  "https://41371103hjnh.github.io/human-lab/bgm.m4a"
+);
     bgmRef.current.loop = true;
     bgmRef.current.volume = 0.25;
   }
