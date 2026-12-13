@@ -53,6 +53,40 @@ const titles: Record<string, string> = {
 export default function App() {
   const { model, warning, setWarning } = useStore();
   const player = usePlayer();
+  // 背景音樂
+const bgmRef = useRef<HTMLAudioElement | null>(null);
+
+useEffect(() => {
+  if (!bgmRef.current) {
+    bgmRef.current = new Audio(
+      `${import.meta.env.BASE_URL}bgm.m4a`
+    );
+    bgmRef.current.loop = true;
+    bgmRef.current.volume = 0.25;
+  }
+
+  const bgm = bgmRef.current;
+
+  const playMusic = () => {
+    if (model.settings.sound && bgm.paused) {
+      bgm.play().catch(() => {});
+    }
+  };
+
+  if (model.settings.sound) {
+    playMusic();
+    window.addEventListener("click", playMusic);
+    window.addEventListener("keydown", playMusic);
+  } else {
+    bgm.pause();
+  }
+
+  return () => {
+    window.removeEventListener("click", playMusic);
+    window.removeEventListener("keydown", playMusic);
+    bgm.pause();
+  };
+}, [model.settings.sound]);
   const guard = useRef(false), currentPage = useRef(location.hash.slice(1) || "home");
   const registerGuard = useCallback((active: boolean) => { guard.current = active; }, []);
   const [pendingPage, setPendingPage] = useState<string | null>(null);
